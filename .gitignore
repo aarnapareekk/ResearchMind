@@ -1,0 +1,10 @@
+.env
+myenv/
+__pycache__/
+*.pyc
+*.pyo
+data/papers/
+data/images/
+data/tables/
+data/processed/
+*.pdf

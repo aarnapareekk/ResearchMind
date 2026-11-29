@@ -1,0 +1,7 @@
+Artificial intelligence is intelligence demonstrated by machines. AI research is the study of intelligent agents that perceive their environment and take actions to achieve goals.
+
+Machine learning is a subset of artificial intelligence that automates analytical model building. Systems can learn from data, identify patterns, and make decisions with minimal human intervention.
+
+Deep learning is part of machine learning based on artificial neural networks. Learning can be supervised, semi-supervised, or unsupervised.
+
+Natural language processing is a subfield of computer science and AI concerned with interactions between computers and human language.
